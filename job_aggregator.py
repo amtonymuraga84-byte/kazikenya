@@ -135,9 +135,20 @@ def fetch_reliefweb():
 # Employer job boards that publish public JSON feeds. Add the board name from the careers-page address:
 #   Greenhouse: boards.greenhouse.io/<name>   Lever: jobs.lever.co/<name>   Workable: apply.workable.com/<name>
 # Format: ("Display name", "<board name>"). Only Kenya / Africa-eligible roles pass the Claude filter.
-GREENHOUSE = []
-LEVER = []
-WORKABLE = []
+GREENHOUSE = [
+    ("One Acre Fund Kenya", "oafkenya"),
+    ("One Acre Fund", "oneacrefundglobal"),
+    ("Sama", "samainc"),
+]
+LEVER = [
+    ("Busara Center for Behavioral Economics", "BusaraCenter"),
+    ("Apollo Agriculture", "apolloagriculture"),
+]
+WORKABLE = [
+    ("Laterite", "laterite"),
+    ("Deloitte East Africa", "deloitte-eastafrica"),
+    ("NALA", "nalamoney"),
+]
 
 
 def fetch_boards():
