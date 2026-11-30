@@ -179,7 +179,12 @@ def job_page(j, all_jobs):
           "url": SITE_URL + path, "identifier": {"@type": "PropertyValue", "name": j.get("src", "RemoteKazi"), "value": j["id"]}}
     # the page is taken down at the deadline or MAX_AGE_DAYS after posting, whichever comes first
     gone = (datetime.fromisoformat(posted).date() + timedelta(days=MAX_AGE_DAYS)).isoformat()
-    ld["validThrough"] = min(j["deadline"], gone) if j.get("deadline") else gone
+    # except hand-added (Direct) jobs with a deadline, which stay up until that deadline (see job_aggregator.py),
+    # so their validThrough must be the deadline or Google sees an expired JobPosting on a live page
+    if j.get("deadline") and j.get("src") == "Direct":
+        ld["validThrough"] = j["deadline"]
+    else:
+        ld["validThrough"] = min(j["deadline"], gone) if j.get("deadline") else gone
     if j["y"] == "Not stated":
         ld.pop("employmentType")
     if remote:
@@ -608,7 +613,7 @@ def static_pages():
         "Do not share sensitive details until you have verified the employer.</p>"
         "<h2>Your rights</h2><p>You may ask what data we hold about you, and request correction or deletion, by emailing "
         f"<a href='mailto:{E(CONTACT_EMAIL)}'>{E(CONTACT_EMAIL)}</a>.</p>"))
-    write("/terms/", page("Terms of Use | RemoteKazi", "Terms for using RemoteKazi.", "/terms/",
+    write("/terms/", page("Terms of Use | RemoteKazi", "RemoteKazi terms of use: we list third-party jobs and are not the employer. Verify every employer, never pay for a job, and know how listings are removed.", "/terms/",
         f"<h1>Terms of Use</h1><p class='meta'>Last updated {PAGES_UPDATED}</p>"
         "<p>RemoteKazi is an information service. Listings come from third parties, we are not the employer, and we cannot guarantee "
         "that any job is genuine, available or accurate.</p><ul><li>Verify each employer before sharing personal information or applying.</li>"
