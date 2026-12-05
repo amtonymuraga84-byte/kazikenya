@@ -556,7 +556,7 @@ def static_pages():
     write("/guides/index.html", page("Career Guides | RemoteKazi", "CV, interview and job-scam guides for Kenyan job seekers.",
                                      "/guides/", f"<h1>Career guides</h1><ul>{items}</ul>"))
     write("/about/", page("About RemoteKazi: Who We Are and How We Check Jobs",
-        "RemoteKazi is a free Kenyan job site founded by mechanical engineer Cherop Antony Muigai. How we find, check and publish jobs and articles.", "/about/",
+        "RemoteKazi is a free Kenyan job site founded by mechanical engineer Antony Muigai Cherop. How we find, check and publish jobs and articles.", "/about/",
         "<h1>About RemoteKazi</h1>"
         "<p class='lead'>RemoteKazi is a free job site for people in Kenya. We list vacancies across the country and remote roles "
         "open to Kenyan applicants, and we publish practical guides on CVs, interviews, salaries and the documents employers ask for.</p>"
@@ -565,7 +565,7 @@ def static_pages():
         "copied posts and outright scams that ask for a \u201cprocessing fee\u201d. RemoteKazi was started to give job seekers one "
         "clean place to find genuine openings, with every listing linking straight to the employer's own page.</p>"
         "<h2>Who runs RemoteKazi</h2>"
-        "<p>RemoteKazi was founded and is run by <b>Cherop Antony Muigai</b>, a mechanical engineer based in Nairobi. Antony holds a "
+        "<p>RemoteKazi was founded and is run by <b>Antony Muigai Cherop</b>, a mechanical engineer based in Nairobi. Antony holds a "
         "Bachelor of Science in Mechanical Engineering from Jomo Kenyatta University of Agriculture and Technology (JKUAT) and has "
         "worked in manufacturing, equipment maintenance and site supervision on large residential projects.</p>"
         "<p>Having gone through the Kenyan job market himself, from university to the factory floor and construction sites, he built "
@@ -589,7 +589,7 @@ def static_pages():
         f'<a href="mailto:{E(CONTACT_EMAIL)}">{E(CONTACT_EMAIL)}</a>. See our <a href="/contact/">contact page</a>.</p>',
         '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "AboutPage",
             "url": SITE_URL + "/about/", "mainEntity": {"@type": "Organization", "name": "RemoteKazi", "url": SITE_URL + "/",
-            "founder": {"@type": "Person", "name": "Cherop Antony Muigai", "jobTitle": "Mechanical Engineer",
+            "founder": {"@type": "Person", "name": "Antony Muigai Cherop", "jobTitle": "Mechanical Engineer",
                         "alumniOf": "Jomo Kenyatta University of Agriculture and Technology"}}}) + '</script>'))
     write("/contact/", page("Contact RemoteKazi", "Contact RemoteKazi to report a job or scam, correct an error, or ask about featured listings for employers.", "/contact/",
         f'<h1>Contact us</h1><p>Email <a href="mailto:{E(CONTACT_EMAIL)}">{E(CONTACT_EMAIL)}</a>. We usually reply within two working days.</p>'
