@@ -566,6 +566,13 @@
   "k": "Finance",
   "closed": "2026-11-03"
  },
+ "dental-cad-designer-crowns-exocad-3shape-snap-dental-labs-217665": {
+  "t": "Dental CAD Designer - Crowns (exocad / 3Shape)",
+  "c": "Snap Dental Labs",
+  "l": "Remote",
+  "k": "Health",
+  "closed": "2026-12-06"
+ },
  "depot-field-clerk-reeds-africa-consult-717775": {
   "t": "Depot Field Clerk",
   "c": "Reeds Africa Consult",
@@ -713,6 +720,13 @@
   "k": "Finance",
   "closed": "2026-11-05"
  },
+ "finance-manager-apollo-agriculture-c4d058": {
+  "t": "Finance Manager",
+  "c": "Apollo Agriculture",
+  "l": "Nairobi",
+  "k": "Finance",
+  "closed": "2026-12-06"
+ },
  "finance-officer-enabling-leadership-e7dc6d": {
   "t": "Finance Officer",
   "c": "Enabling Leadership",
@@ -748,6 +762,20 @@
   "k": "Tech",
   "closed": "2026-11-27"
  },
+ "global-data-coordinator-one-acre-fund-kenya-bcc3a6": {
+  "t": "Global Data Coordinator",
+  "c": "One Acre Fund Kenya",
+  "l": "Nairobi",
+  "k": "Logistics",
+  "closed": "2026-12-06"
+ },
+ "global-supply-chain-capability-manager-one-acre-fund-2d6954": {
+  "t": "Global Supply Chain Capability Manager",
+  "c": "One Acre Fund",
+  "l": "Nairobi",
+  "k": "Logistics",
+  "closed": "2026-12-06"
+ },
  "google-ads-media-buyer-growth-agency-via-jobgether-4a43a6": {
   "t": "Google Ads Media Buyer",
   "c": "Growth Agency (via Jobgether)",
@@ -782,6 +810,41 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-03"
+ },
+ "head-of-finance-deloitte-east-africa-7bb87e": {
+  "t": "Head of Finance",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Finance",
+  "closed": "2026-12-06"
+ },
+ "head-of-human-resources-deloitte-east-africa-9ce6f8": {
+  "t": "Head of Human Resources",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
+ "head-of-internal-audit-risk-and-compliance-deloitte-east-afr-e4ac1c": {
+  "t": "Head of Internal Audit, Risk and Compliance",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Finance",
+  "closed": "2026-12-06"
+ },
+ "head-of-security-deloitte-east-africa-c015fe": {
+  "t": "Head of Security",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
+ "head-of-sustainability-deloitte-east-africa-b8ab62": {
+  "t": "Head of Sustainability",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-06"
  },
  "head-of-technology-sanctuary-computer-garden3d-cf51ee": {
   "t": "Head of Technology",
@@ -979,6 +1042,20 @@
   "k": "Other",
   "closed": "2026-10-24"
  },
+ "maintenance-supervisor-fixed-term-one-acre-fund-kenya-81c7b4": {
+  "t": "Maintenance Supervisor (Fixed-Term)",
+  "c": "One Acre Fund Kenya",
+  "l": "Rukanga",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
+ "manager-credit-strategy-operations-apollo-agriculture-162651": {
+  "t": "Manager – Credit Strategy & Operations",
+  "c": "Apollo Agriculture",
+  "l": "Nairobi",
+  "k": "Finance",
+  "closed": "2026-12-06"
+ },
  "manager-product-design-carrot-306d40": {
   "t": "Manager, Product Design",
   "c": "Carrot",
@@ -1020,6 +1097,13 @@
   "l": "Other Kenya",
   "k": "Other",
   "closed": "2026-10-26"
+ },
+ "mechanical-maintenance-officer-fixed-term-one-acre-fund-keny-aa2495": {
+  "t": "Mechanical Maintenance Officer (Fixed-Term)",
+  "c": "One Acre Fund Kenya (Tupande)",
+  "l": "Rukanga",
+  "k": "Other",
+  "closed": "2026-12-06"
  },
  "medical-laboratory-technician-wama-hospital-9a1863": {
   "t": "Medical Laboratory Technician",
@@ -1406,6 +1490,13 @@
   "k": "Finance",
   "closed": "2026-11-24"
  },
+ "research-associate-laterite-739cee": {
+  "t": "Research Associate",
+  "c": "Laterite",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
  "resident-physician-avenue-healthcare-ccab78": {
   "t": "Resident Physician",
   "c": "Avenue Healthcare",
@@ -1448,6 +1539,13 @@
   "k": "Tech",
   "closed": "2026-10-24"
  },
+ "senior-associate-food-systems-agriculture-and-climate-resili-bd42f1": {
+  "t": "Senior Associate - Food Systems, Agriculture and Climate Resilience Management",
+  "c": "Busara Center for Behavioral Economics",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
  "senior-backend-cloud-engineer-halcyon-3c4d88": {
   "t": "Senior Backend Cloud Engineer",
   "c": "Halcyon",
@@ -1461,6 +1559,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-18"
+ },
+ "senior-data-engineer-lemon-io-680440": {
+  "t": "Senior Data Engineer",
+  "c": "Lemon.io",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-06"
  },
  "senior-dbt-developer-analytics-engineer-proxify-ab-b0d412": {
   "t": "Senior dbt Developer (Analytics Engineer)",
@@ -1538,6 +1643,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-27"
+ },
+ "senior-quality-assurance-supervisor-fixed-term-one-acre-fund-a82edb": {
+  "t": "Senior Quality Assurance Supervisor (Fixed-term)",
+  "c": "One Acre Fund Kenya (Tupande)",
+  "l": "Sagana",
+  "k": "Other",
+  "closed": "2026-12-06"
  },
  "senior-security-operations-manager-carrot-fdda89": {
   "t": "Senior Security Operations Manager",
@@ -1721,6 +1833,62 @@
   "k": "Finance",
   "closed": "2026-11-01"
  },
+ "tupande-crop-sourcing-coordinator-one-acre-fund-kenya-984ea4": {
+  "t": "Tupande Crop Sourcing Coordinator",
+  "c": "One Acre Fund Kenya",
+  "l": "Sagana",
+  "k": "Logistics",
+  "closed": "2026-12-06"
+ },
+ "tupande-electrical-maintenance-officer-fixed-term-one-acre-f-f72977": {
+  "t": "Tupande Electrical Maintenance Officer (Fixed-Term)",
+  "c": "One Acre Fund Kenya",
+  "l": "Rukanga",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
+ "tupande-health-safety-security-and-transport-hsst-coordinato-3ba00e": {
+  "t": "Tupande Health, Safety, Security, and Transport (HSST) Coordinator",
+  "c": "One Acre Fund Kenya",
+  "l": "Kakamega",
+  "k": "Logistics",
+  "closed": "2026-12-06"
+ },
+ "tupande-plc-operator-fixed-term-one-acre-fund-kenya-a5083d": {
+  "t": "Tupande PLC Operator (Fixed-term)",
+  "c": "One Acre Fund Kenya",
+  "l": "Sagana",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
+ "tupande-procurement-senior-coordinator-bu-support-one-acre-f-c252fc": {
+  "t": "Tupande Procurement Senior Coordinator - BU Support",
+  "c": "One Acre Fund Kenya",
+  "l": "Kakamega",
+  "k": "Logistics",
+  "closed": "2026-12-06"
+ },
+ "tupande-transport-and-dispatch-senior-supervisor-one-acre-fu-9bfbde": {
+  "t": "Tupande Transport and Dispatch Senior Supervisor",
+  "c": "One Acre Fund Kenya",
+  "l": "Kakamega",
+  "k": "Logistics",
+  "closed": "2026-12-06"
+ },
+ "tupande-zone-supervisor-ntmaru-and-oldanyati-one-acre-fund-k-520ab5": {
+  "t": "Tupande Zone Supervisor (Ntmaru and Oldanyati)",
+  "c": "One Acre Fund Kenya",
+  "l": "Other Kenya",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
+ "tupande-zone-supervisor-rift-region-one-acre-fund-kenya-8893b8": {
+  "t": "Tupande Zone Supervisor - Rift Region",
+  "c": "One Acre Fund Kenya",
+  "l": "Other Kenya",
+  "k": "Other",
+  "closed": "2026-12-06"
+ },
  "virtual-assistant-operations-marketing-coordinator-remote-ra-bc4427": {
   "t": "Virtual Assistant (Operations & Marketing Coordinator)",
   "c": "Remote Raven",
@@ -1741,6 +1909,13 @@
   "l": "Other Kenya",
   "k": "Other",
   "closed": "2026-10-24"
+ },
+ "warehouse-inventory-dispatch-senior-supervisor-fixed-term-on-0424d7": {
+  "t": "Warehouse Inventory & Dispatch Senior Supervisor (Fixed-Term)",
+  "c": "One Acre Fund Kenya (Tupande)",
+  "l": "Kakamega",
+  "k": "Logistics",
+  "closed": "2026-12-06"
  },
  "warehouse-worker-truck-driver-u-s-embassy-to-kenya-04c05b": {
   "t": "Warehouse Worker (Truck Driver)",
