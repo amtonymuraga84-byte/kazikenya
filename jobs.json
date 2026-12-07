@@ -1,5 +1,22 @@
 [
  {
+  "id": "ea719f77a821b859",
+  "t": "Senior Site Reliability Engineer",
+  "c": "Sezzle",
+  "l": "Remote",
+  "k": "Tech",
+  "y": "Not stated",
+  "p": "$7000 - $12000 per month (Gross in USD)",
+  "x": "Sezzle, a fintech company offering interest-free installment plans, is hiring a Senior Site Reliability Engineer with 12+ years of experience. The role covers building scalable infrastructure on Kubernetes and AWS, capacity planning, alerting and SLAs, and leading AI enablement efforts. The engineer will also mentor others and set best practices for observability, security and CI/CD.",
+  "u": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "src": "WeWorkRemotely",
+  "deadline": "",
+  "posted": "2026-12-07",
+  "f": 0,
+  "slug": "senior-site-reliability-engineer-sezzle-ea719f",
+  "dup_of": ""
+ },
+ {
   "id": "183a8d791d54192e",
   "t": "Head of Revenue Operations",
   "c": "ElevenLabs",
@@ -201,40 +218,6 @@
   "posted": "2026-12-03",
   "f": 0,
   "slug": "director-vice-president-app-install-campaigns-z1-tech-1a1ea5",
-  "dup_of": ""
- },
- {
-  "id": "d283177b2b879bcf",
-  "t": "Senior Associate - Governance",
-  "c": "Busara Center for Behavioral Economics",
-  "l": "Nairobi",
-  "k": "Other",
-  "y": "Not stated",
-  "p": "",
-  "x": "Busara, a research and advisory organization headquartered in Nairobi, is hiring a Senior Associate for its governance work. The person will act as project manager and technical lead for external projects, working directly with clients and partners and managing project staff. The role applies a behavioural science lens to research problems while keeping to timelines and budgets.",
-  "u": "https://jobs.lever.co/BusaraCenter/a8129c18-baa7-45e1-96df-bd53c6e8779f",
-  "src": "Busara Center for Behavioral Economics",
-  "deadline": "",
-  "posted": "2026-12-01",
-  "f": 0,
-  "slug": "senior-associate-governance-busara-center-for-behavioral-eco-d28317",
-  "dup_of": ""
- },
- {
-  "id": "ac3e08f46f8fa203",
-  "t": "Project Coordinator",
-  "c": "Anovia",
-  "l": "Remote",
-  "k": "Other",
-  "y": "Not stated",
-  "p": "",
-  "x": "Anovia, a technology outsourcing and support provider for the telecommunications industry, is hiring a remote Project Coordinator. The role covers project planning, scheduling, tracking deliverables and risks, coordinating teams, maintaining reports, and following PMO processes. Candidates need at least 4 years of similar experience, including 2+ years in project coordination or support, and proficiency in Microsoft Office and project management tools such as Smartsheet, MS Project or JIRA.",
-  "u": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
-  "src": "WeWorkRemotely",
-  "deadline": "",
-  "posted": "2026-12-01",
-  "f": 0,
-  "slug": "project-coordinator-anovia-ac3e08",
   "dup_of": ""
  },
  {

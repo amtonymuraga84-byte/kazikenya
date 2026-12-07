@@ -1329,6 +1329,13 @@
   "k": "Finance",
   "closed": "2026-11-10"
  },
+ "project-coordinator-anovia-ac3e08": {
+  "t": "Project Coordinator",
+  "c": "Anovia",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-07"
+ },
  "project-lead-functional-excellence-care-63818e": {
   "t": "Project Lead – Functional Excellence",
   "c": "CARE",
@@ -1545,6 +1552,13 @@
   "l": "Nairobi",
   "k": "Other",
   "closed": "2026-12-06"
+ },
+ "senior-associate-governance-busara-center-for-behavioral-eco-d28317": {
+  "t": "Senior Associate - Governance",
+  "c": "Busara Center for Behavioral Economics",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-07"
  },
  "senior-backend-cloud-engineer-halcyon-3c4d88": {
   "t": "Senior Backend Cloud Engineer",
