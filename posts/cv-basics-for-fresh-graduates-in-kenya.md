@@ -6,7 +6,9 @@ author: RemoteKazi Team
 tag: Careers
 description: How to write a clear CV as a fresh graduate in Kenya: the sections to include, what to leave out, how to show results without experience, and how to check it.
 summary: Your CV is often the only thing a recruiter reads before deciding whether to call you. This guide shows fresh graduates how to build a clean two-page CV, what to put in each section, what to leave out, and how to use the PSC online system without being rejected for incomplete details.
-image: /images/covers/cv-basics-for-fresh-graduates-in-kenya.jpg
+image: /images/illustrations/cv-basics-for-fresh-graduates-in-kenya.jpg
+image_caption: A clear, scannable CV shows a graduate's education, experience and skills at a glance
+image_credit: Illustration: RemoteKazi
 ---
 A fresh graduate often thinks, "I have nothing to put on my CV." In reality you have a degree or diploma, projects, attachment or internship, student leadership and volunteering. The task is to present them clearly. This guide covers the basics that careers services at universities recommend, and what the Public Service Commission (PSC) says about its online application system.
 
