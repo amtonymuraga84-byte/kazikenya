@@ -615,6 +615,13 @@
   "k": "Tech",
   "closed": "2026-11-20"
  },
+ "director-vice-president-app-install-campaigns-z1-tech-1a1ea5": {
+  "t": "Director/Vice President, App-Install Campaigns",
+  "c": "Z1 Tech",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-09"
+ },
  "dispatch-clerk-moko-home-living-87268a": {
   "t": "Dispatch Clerk",
   "c": "Moko Home + Living",
@@ -1056,6 +1063,13 @@
   "k": "Finance",
   "closed": "2026-12-06"
  },
+ "manager-investor-relations-deloitte-east-africa-536438": {
+  "t": "Manager, Investor Relations",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Finance",
+  "closed": "2026-12-09"
+ },
  "manager-product-design-carrot-306d40": {
   "t": "Manager, Product Design",
   "c": "Carrot",
@@ -1321,6 +1335,13 @@
   "l": "Remote",
   "k": "Other",
   "closed": "2026-11-16"
+ },
+ "product-outcome-manager-revinate-857148": {
+  "t": "Product Outcome Manager",
+  "c": "Revinate",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-09"
  },
  "program-accountant-international-livestock-research-institut-ff73dd": {
   "t": "Program Accountant",
@@ -1623,6 +1644,13 @@
   "k": "Sales",
   "closed": "2026-12-01"
  },
+ "senior-human-resources-officer-performance-management-deloit-97af67": {
+  "t": "Senior Human Resources Officer (Performance Management)",
+  "c": "Deloitte East Africa",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-09"
+ },
  "senior-magento-developer-lemon-io-eb7fec": {
   "t": "Senior Magento Developer",
   "c": "Lemon.io",
@@ -1797,6 +1825,13 @@
   "l": "Other Kenya",
   "k": "Logistics",
   "closed": "2026-10-19"
+ },
+ "support-engineer-euler-8218c9": {
+  "t": "Support Engineer",
+  "c": "EULER",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-09"
  },
  "swahili-language-specialist-freelance-ai-trainer-meridial-27da89": {
   "t": "Swahili Language Specialist – Freelance AI Trainer",
