@@ -17,6 +17,23 @@
   "dup_of": ""
  },
  {
+  "id": "2865ca996298e70d",
+  "t": "Senior Software Engineer, Security Platform",
+  "c": "Sezzle",
+  "l": "Remote",
+  "k": "Tech",
+  "y": "Not stated",
+  "p": "$5,000 - $9,500 per month (Gross in USD)",
+  "x": "Sezzle wants a senior engineer with 6+ years of experience to build and run the services behind its security team's platform. The work is mainly in Go and Python on AWS and Kubernetes. It covers a NATS-based event bus, GitLab CI security gates and AI-assisted triage workflows. The role is fully remote and reports to the Director of Information Security.",
+  "u": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-security-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "src": "WeWorkRemotely",
+  "deadline": "",
+  "posted": "2026-12-09",
+  "f": 0,
+  "slug": "senior-software-engineer-security-platform-sezzle-2865ca",
+  "dup_of": ""
+ },
+ {
   "id": "a6cfaa8c80bfdb77",
   "t": "Chief of Staff to the Managing Director",
   "c": "Valsoft Corporation",
