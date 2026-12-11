@@ -230,6 +230,13 @@
   "k": "Other",
   "closed": "2026-10-24"
  },
+ "carbon-finance-manager-fixed-term-one-acre-fund-f246c9": {
+  "t": "Carbon Finance Manager (Fixed-Term)",
+  "c": "One Acre Fund",
+  "l": "Other Kenya",
+  "k": "Finance",
+  "closed": "2026-12-11"
+ },
  "care-giver-nyumbani-village-9bb341": {
   "t": "Care Giver",
   "c": "Nyumbani Village",
@@ -608,6 +615,13 @@
   "k": "Other",
   "closed": "2026-11-23"
  },
+ "director-of-product-onchain-compliance-trm-labs-0afbd1": {
+  "t": "Director of Product, Onchain Compliance",
+  "c": "TRM Labs",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-11"
+ },
  "director-solutions-engineering-rhondos-inc-47ded7": {
   "t": "Director, Solutions Engineering",
   "c": "RHONDOS Inc",
@@ -768,6 +782,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-27"
+ },
+ "fx-trader-nala-feadda": {
+  "t": "FX Trader",
+  "c": "NALA",
+  "l": "Nairobi",
+  "k": "Finance",
+  "closed": "2026-12-11"
  },
  "global-data-coordinator-one-acre-fund-kenya-bcc3a6": {
   "t": "Global Data Coordinator",
@@ -1832,6 +1853,13 @@
   "l": "Remote",
   "k": "Other",
   "closed": "2026-11-20"
+ },
+ "staff-engineer-mobile-healthie-906c0b": {
+  "t": "Staff Engineer, Mobile",
+  "c": "Healthie",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-11"
  },
  "station-manager-luqman-petroleum-612a9c": {
   "t": "Station Manager",
