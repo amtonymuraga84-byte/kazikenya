@@ -26,9 +26,10 @@ MAX_AGE_DAYS = 5          # a listing stays up until its deadline, or at most 5 
 ALLOWED_RISK = {"low"}    # no human review step, so only publish low-risk jobs
 HEADERS = {"User-Agent": "RemoteKaziBot/1.0 (+https://remotekazi.com/about/)"}
 
-# .strip(): a key pasted into GitHub secrets with a trailing space or line break makes every
-# request fail with "LocalProtocolError" (illegal header value), so no jobs get added.
-client = anthropic.Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY", "").strip() or None)
+# API keys never contain whitespace. A key pasted into GitHub secrets with a space or line break
+# (even in the middle) makes every request fail with "LocalProtocolError" (illegal header value),
+# so no jobs get added. Remove all whitespace before use.
+client = anthropic.Anthropic(api_key=re.sub(r"\s+", "", os.environ.get("ANTHROPIC_API_KEY", "")) or None)
 
 
 def load(path, default):
