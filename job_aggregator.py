@@ -26,7 +26,9 @@ MAX_AGE_DAYS = 5          # a listing stays up until its deadline, or at most 5 
 ALLOWED_RISK = {"low"}    # no human review step, so only publish low-risk jobs
 HEADERS = {"User-Agent": "RemoteKaziBot/1.0 (+https://remotekazi.com/about/)"}
 
-client = anthropic.Anthropic()
+# .strip(): a key pasted into GitHub secrets with a trailing space or line break makes every
+# request fail with "LocalProtocolError" (illegal header value), so no jobs get added.
+client = anthropic.Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY", "").strip() or None)
 
 
 def load(path, default):
@@ -278,7 +280,7 @@ def main():
                 seen.discard(jid)       # not processed: retry it on the next run
                 failed += 1
                 print(f"Cleanup failed for {url}: {e}")
-                if "credit balance" in str(e).lower():
+                if "credit balance" in str(e).lower() or "LocalProtocolError" in str(e):
                     key_error = e
                     break
                 continue
