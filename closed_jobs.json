@@ -1063,6 +1063,13 @@
   "k": "Logistics",
   "closed": "2026-11-06"
  },
+ "kenya-defence-forces-kdf-recruitment-2026-kenya-defence-forc-dd8d46": {
+  "t": "Kenya Defence Forces (KDF) Recruitment 2026",
+  "c": "Kenya Defence Forces",
+  "l": "Other Kenya",
+  "k": "Other",
+  "closed": "2026-12-13"
+ },
  "la-riba-universal-banker-coast-absa-bank-limited-fe6cfa": {
   "t": "La Riba Universal Banker – Coast",
   "c": "Absa Bank Limited",
@@ -1762,6 +1769,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-05"
+ },
+ "senior-site-reliability-engineer-sezzle-ea719f": {
+  "t": "Senior Site Reliability Engineer",
+  "c": "Sezzle",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-13"
  },
  "seo-content-specialist-donorbox-df4947": {
   "t": "SEO Content Specialist",
