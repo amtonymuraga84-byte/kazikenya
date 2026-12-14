@@ -177,14 +177,17 @@ def job_page(j, all_jobs):
           "datePosted": posted, "employmentType": EMP.get(j["y"], "OTHER"),
           "hiringOrganization": {"@type": "Organization", "name": j["c"]}, "directApply": False,
           "url": SITE_URL + path, "identifier": {"@type": "PropertyValue", "name": j.get("src", "RemoteKazi"), "value": j["id"]}}
-    # the page is taken down at the deadline or MAX_AGE_DAYS after posting, whichever comes first
-    gone = (datetime.fromisoformat(posted).date() + timedelta(days=MAX_AGE_DAYS)).isoformat()
-    # except hand-added (Direct) jobs with a deadline, which stay up until that deadline (see job_aggregator.py),
-    # so their validThrough must be the deadline or Google sees an expired JobPosting on a live page
+    # the page is taken down at the deadline or MAX_AGE_DAYS after posting, whichever comes first.
+    # job_aggregator.py keeps a job through its last day and the NEXT daily run removes it; GitHub often starts
+    # that run many hours late (seen as late as 19:00 UTC), so the page is still live the day after. validThrough
+    # therefore runs to the end of the day the page is removed (Nairobi time), or Google sees an expired JobPosting.
+    gone = (datetime.fromisoformat(posted[:10]).date() + timedelta(days=MAX_AGE_DAYS + 1)).isoformat()
+    eod = lambda d: f"{d[:10]}T23:59:59+03:00"
+    # hand-added (Direct) jobs with a deadline stay up until that deadline (see job_aggregator.py)
     if j.get("deadline") and j.get("src") == "Direct":
-        ld["validThrough"] = j["deadline"]
+        ld["validThrough"] = eod(j["deadline"])
     else:
-        ld["validThrough"] = min(j["deadline"], gone) if j.get("deadline") else gone
+        ld["validThrough"] = eod(min(j["deadline"], gone) if j.get("deadline") else gone)
     if j["y"] == "Not stated":
         ld.pop("employmentType")
     if remote:
