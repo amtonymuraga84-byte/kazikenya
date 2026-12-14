@@ -111,6 +111,13 @@
   "k": "Education",
   "closed": "2026-11-18"
  },
+ "application-security-engineer-intermedia-b0674a": {
+  "t": "Application Security Engineer",
+  "c": "Intermedia",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-14"
+ },
  "associate-field-manager-call-center-givedirectly-94b2b7": {
   "t": "Associate Field Manager – Call Center",
   "c": "GiveDirectly",
@@ -271,6 +278,13 @@
   "l": "Other Kenya",
   "k": "Other",
   "closed": "2026-11-02"
+ },
+ "chief-of-staff-to-the-managing-director-valsoft-corporation-a6cfaa": {
+  "t": "Chief of Staff to the Managing Director",
+  "c": "Valsoft Corporation",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-14"
  },
  "cleaner-hill-court-resort-spa-8ca64f": {
   "t": "Cleaner",
@@ -789,6 +803,13 @@
   "l": "Nairobi",
   "k": "Finance",
   "closed": "2026-12-11"
+ },
+ "genesys-cloud-architect-miratech-70a16f": {
+  "t": "Genesys Cloud Architect",
+  "c": "Miratech",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-14"
  },
  "global-data-coordinator-one-acre-fund-kenya-bcc3a6": {
   "t": "Global Data Coordinator",
