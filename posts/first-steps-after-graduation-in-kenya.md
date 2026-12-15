@@ -6,7 +6,9 @@ author: RemoteKazi Team
 tag: Guides
 description: Finished college or university? A practical checklist for Kenyan graduates: documents, HELB, KRA, SHA, job seeker registration, internships and business.
 summary: The weeks after your final exams are a good time to put your papers and accounts in order. This guide covers what to do first: documents, your KRA PIN, police clearance, HELB repayment, SHA, job seeker registration, internships and starting small on your own.
-image: /images/covers/first-steps-after-graduation-in-kenya.jpg
+image: /images/illustrations/first-steps-after-graduation-in-kenya.jpg
+image_caption: A new graduate works through a checklist on the way to a first job
+image_credit: Illustration: RemoteKazi
 ---
 The exams are over and people are already asking where you are working. A job may take a while, and that is common. What you can control now is being ready, so that a missing document does not cost you an opportunity.
 
