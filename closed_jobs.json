@@ -76,6 +76,13 @@
   "k": "Sales",
   "closed": "2026-11-28"
  },
+ "ai-creative-engineer-social-media-elvoro-07f795": {
+  "t": "AI Creative Engineer (Social Media)",
+  "c": "Elvoro",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
+ },
  "ai-creative-engineer-social-media-elvoro-2d13b4": {
   "t": "AI Creative Engineer (Social Media)",
   "c": "Elvoro",
@@ -103,6 +110,13 @@
   "l": "Nairobi",
   "k": "Other",
   "closed": "2026-10-24"
+ },
+ "amazon-marketplace-manager-hadley-designs-3a6659": {
+  "t": "Amazon Marketplace Manager",
+  "c": "Hadley Designs",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-18"
  },
  "ap-physics-instructor-american-straight-a-academy-4ca8f6": {
   "t": "AP Physics Instructor",
@@ -138,6 +152,20 @@
   "l": "Other Kenya",
   "k": "Other",
   "closed": "2026-11-09"
+ },
+ "avocado-oil-warehouse-receiving-senior-coordinator-and-senio-70af53": {
+  "t": "Avocado Oil Warehouse Receiving Senior Coordinator and Senior Supervisor (Fixed-Term)",
+  "c": "One Acre Fund Kenya",
+  "l": "Sagana",
+  "k": "Logistics",
+  "closed": "2026-12-18"
+ },
+ "avocado-oil-warehouse-ripening-senior-coordinator-and-senior-18d16e": {
+  "t": "Avocado Oil Warehouse (Ripening) Senior Coordinator and Senior Supervisor",
+  "c": "One Acre Fund Kenya",
+  "l": "Sagana",
+  "k": "Logistics",
+  "closed": "2026-12-18"
  },
  "be-our-content-creator-and-discover-nairobi-worldpackers-dmvph9": {
   "t": "Be our content creator and discover Nairobi !",
@@ -384,6 +412,20 @@
   "k": "Other",
   "closed": "2026-11-16"
  },
+ "content-writer-contra-labs-072e22": {
+  "t": "Content Writer",
+  "c": "Contra Labs",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-18"
+ },
+ "copywriter-contra-labs-42fd51": {
+  "t": "Copywriter",
+  "c": "Contra Labs",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-18"
+ },
  "corporate-counsel-commercial-carrot-40fbe5": {
   "t": "Corporate Counsel, Commercial",
   "c": "Carrot",
@@ -622,6 +664,13 @@
   "k": "Sales",
   "closed": "2026-10-24"
  },
+ "director-customer-services-elation-health-03453a": {
+  "t": "Director, Customer Services",
+  "c": "Elation Health",
+  "l": "Remote",
+  "k": "Health",
+  "closed": "2026-12-18"
+ },
  "director-of-content-strategy-wevote-2f2c9c": {
   "t": "Director of Content Strategy",
   "c": "WeVote",
@@ -712,6 +761,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-12-15"
+ },
+ "enterprise-sales-development-representative-toptal-ccc3e9": {
+  "t": "Enterprise Sales Development Representative",
+  "c": "Toptal",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-18"
  },
  "entry-level-image-and-video-annotator-initlabel-849a49": {
   "t": "Entry Level Image and Video Annotator",
@@ -908,6 +964,13 @@
   "l": "Nairobi",
   "k": "Other",
   "closed": "2026-12-06"
+ },
+ "head-of-technology-garden3d-sanctuary-computer-7b7254": {
+  "t": "Head of Technology",
+  "c": "garden3d (Sanctuary Computer)",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
  },
  "head-of-technology-sanctuary-computer-garden3d-cf51ee": {
   "t": "Head of Technology",
@@ -1371,6 +1434,13 @@
   "k": "Other",
   "closed": "2026-11-09"
  },
+ "partnerships-outbound-growth-specialist-barn2-a675b2": {
+  "t": "Partnerships & Outbound Growth Specialist",
+  "c": "Barn2",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-18"
+ },
  "petrol-station-attendant-peoplelink-consultants-ltd-26d31a": {
   "t": "Petrol Station Attendant",
   "c": "Peoplelink Consultants Ltd",
@@ -1524,6 +1594,13 @@
   "l": "Remote",
   "k": "Finance",
   "closed": "2026-10-19"
+ },
+ "remote-ai-prompt-engineering-evaluation-full-time-part-time--39b913": {
+  "t": "Remote AI Prompt Engineering & Evaluation (Full-time/Part-time)",
+  "c": "DataAnnotation.tech",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
  },
  "remote-customer-support-agent-quickmail-52e773": {
   "t": "Remote Customer Support Agent",
@@ -1707,6 +1784,13 @@
   "k": "Education",
   "closed": "2026-11-21"
  },
+ "senior-fullstack-developer-react-js-node-js-proxify-ab-1da587": {
+  "t": "Senior Fullstack Developer (React.js / Node.js)",
+  "c": "Proxify AB",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
+ },
  "senior-fullstack-developer-react-js-node-js-proxify-ab-4bf732": {
   "t": "Senior Fullstack Developer (React.js / Node.js)",
   "c": "Proxify AB",
@@ -1728,6 +1812,13 @@
   "k": "Other",
   "closed": "2026-12-09"
  },
+ "senior-independent-software-developer-a-team-42b345": {
+  "t": "Senior Independent Software Developer",
+  "c": "A.Team",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
+ },
  "senior-magento-developer-lemon-io-eb7fec": {
   "t": "Senior Magento Developer",
   "c": "Lemon.io",
@@ -1741,6 +1832,13 @@
   "l": "Remote",
   "k": "Other",
   "closed": "2026-11-22"
+ },
+ "senior-net-developer-lemon-io-8cd8dc": {
+  "t": "Senior .NET Developer",
+  "c": "Lemon.io",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
  },
  "senior-platform-engineer-proxify-ab-1f3e72": {
   "t": "Senior Platform Engineer",
@@ -1770,6 +1868,13 @@
   "k": "Other",
   "closed": "2026-12-06"
  },
+ "senior-react-full-stack-developer-lemon-io-2ea77f": {
+  "t": "Senior React Full-stack Developer",
+  "c": "Lemon.io",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
+ },
  "senior-security-operations-manager-carrot-fdda89": {
   "t": "Senior Security Operations Manager",
   "c": "Carrot",
@@ -1790,6 +1895,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-10-24"
+ },
+ "senior-shopify-developer-storetasker-355a43": {
+  "t": "Senior Shopify Developer",
+  "c": "Storetasker",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
  },
  "senior-shopify-developer-storetasker-dcf49a": {
   "t": "Senior Shopify Developer",
@@ -1812,6 +1924,13 @@
   "k": "Tech",
   "closed": "2026-12-15"
  },
+ "senior-staff-threat-intelligence-analyst-hacks-trm-labs-b4e557": {
+  "t": "Senior / Staff Threat Intelligence Analyst, Hacks",
+  "c": "TRM Labs",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
+ },
  "seo-content-specialist-donorbox-df4947": {
   "t": "SEO Content Specialist",
   "c": "Donorbox",
@@ -1832,6 +1951,13 @@
   "l": "Other Kenya",
   "k": "Tech",
   "closed": "2026-10-27"
+ },
+ "shipping-receiving-and-inventory-clerks-turing-enterprise-in-7684b5": {
+  "t": "Shipping Receiving and Inventory Clerks",
+  "c": "Turing Enterprise Inc.",
+  "l": "Remote",
+  "k": "Logistics",
+  "closed": "2026-12-18"
  },
  "shop-attendant-generations-techzone-49643d": {
   "t": "Shop Attendant",
@@ -1888,6 +2014,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-20"
+ },
+ "software-engineer-react-and-rest-yooli-fcde99": {
+  "t": "Software Engineer - React and REST",
+  "c": "Yooli",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-18"
  },
  "solution-architect-kcb-bank-kenya-0d0be5": {
   "t": "Solution Architect",
@@ -2014,6 +2147,13 @@
   "l": "Kakamega",
   "k": "Logistics",
   "closed": "2026-12-06"
+ },
+ "tupande-soko-avocado-oil-warehouse-quality-assurance-senior--209327": {
+  "t": "Tupande Soko Avocado Oil Warehouse Quality Assurance – Senior Coordinator and Senior Supervisors (Product and Sanitation) (Fixed-Term)",
+  "c": "One Acre Fund Kenya",
+  "l": "Sagana",
+  "k": "Other",
+  "closed": "2026-12-18"
  },
  "tupande-transport-and-dispatch-senior-supervisor-one-acre-fu-9bfbde": {
   "t": "Tupande Transport and Dispatch Senior Supervisor",
