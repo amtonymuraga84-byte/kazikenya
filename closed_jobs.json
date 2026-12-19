@@ -587,6 +587,13 @@
   "k": "Tech",
   "closed": "2026-10-27"
  },
+ "data-analyst-nelson-education-ltd-2e4ece": {
+  "t": "Data Analyst",
+  "c": "Nelson Education LTD",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-19"
+ },
  "data-collectors-jhpiego-d44ce3": {
   "t": "Data Collectors",
   "c": "Jhpiego",
@@ -1119,6 +1126,13 @@
   "k": "Finance",
   "closed": "2026-11-12"
  },
+ "junior-client-accounting-manager-flag-theory-3a9cc8": {
+  "t": "Junior Client Accounting Manager",
+  "c": "Flag Theory",
+  "l": "Remote",
+  "k": "Finance",
+  "closed": "2026-12-19"
+ },
  "junior-data-scientist-pezesha-81cc44": {
   "t": "Junior Data Scientist",
   "c": "Pezesha",
@@ -1370,6 +1384,13 @@
   "l": "Other Kenya",
   "k": "Tech",
   "closed": "2026-11-04"
+ },
+ "online-english-teacher-native-camp-273727": {
+  "t": "Online English Teacher",
+  "c": "Native Camp",
+  "l": "Remote",
+  "k": "Education",
+  "closed": "2026-12-19"
  },
  "online-english-teacher-native-camp-d6365a": {
   "t": "Online English Teacher",
