@@ -76,6 +76,13 @@
   "k": "Sales",
   "closed": "2026-11-28"
  },
+ "affiliate-manager-sales-manager-coconut-ea2565": {
+  "t": "Affiliate Manager / Sales Manager",
+  "c": "Coconut",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-20"
+ },
  "ai-creative-engineer-social-media-elvoro-07f795": {
   "t": "AI Creative Engineer (Social Media)",
   "c": "Elvoro",
@@ -922,6 +929,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-27"
+ },
+ "growth-marketer-quickmail-1e88e6": {
+  "t": "Growth Marketer",
+  "c": "QuickMail",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-20"
  },
  "head-of-engineering-lemon-io-e25e74": {
   "t": "Head of Engineering",
@@ -2196,6 +2210,13 @@
   "l": "Other Kenya",
   "k": "Other",
   "closed": "2026-12-06"
+ },
+ "video-editor-forward-push-law-firm-marketing-f3e4af": {
+  "t": "Video Editor",
+  "c": "Forward Push Law Firm Marketing",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-20"
  },
  "virtual-assistant-operations-marketing-coordinator-remote-ra-bc4427": {
   "t": "Virtual Assistant (Operations & Marketing Coordinator)",

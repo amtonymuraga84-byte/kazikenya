@@ -1,19 +1,11 @@
 🔔 *New jobs on RemoteKazi*
 
-💼 *Licensing Coordinator (Contractor)*
-Duolingo · Remote
-https://remotekazi.com/jobs/licensing-coordinator-contractor-duolingo-834878/
+💼 *Business Development Manager*
+Indus Travels · Remote
+https://remotekazi.com/jobs/business-development-manager-indus-travels-0a0cb6/
 
-💼 *Senior Backend Engineer (Python), AI Platform: AI Model Services*
-GitLab · Remote
-https://remotekazi.com/jobs/senior-backend-engineer-python-ai-platform-ai-model-services-126e16/
-
-💼 *Head of Marketing & Communications*
-garden3d · Remote
-https://remotekazi.com/jobs/head-of-marketing-communications-garden3d-fd581e/
-
-💼 *Full-Cycle Sales & Success Manager*
-Reframe Space Inc. · Remote
-https://remotekazi.com/jobs/full-cycle-sales-success-manager-reframe-space-inc-226d47/
+💼 *Cloud QA Engineer*
+ClickHouse · Remote
+https://remotekazi.com/jobs/cloud-qa-engineer-clickhouse-35ee72/
 
 More jobs: https://remotekazi.com
