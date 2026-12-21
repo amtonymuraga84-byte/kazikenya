@@ -776,6 +776,13 @@
   "k": "Tech",
   "closed": "2026-12-15"
  },
+ "enterprise-account-executive-c4media-inc-44ae97": {
+  "t": "Enterprise Account Executive",
+  "c": "C4Media Inc.",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-21"
+ },
  "enterprise-sales-development-representative-toptal-ccc3e9": {
   "t": "Enterprise Sales Development Representative",
   "c": "Toptal",
@@ -1483,6 +1490,13 @@
   "k": "Other",
   "closed": "2026-10-24"
  },
+ "platform-engineer-kagi-d60aa5": {
+  "t": "Platform Engineer",
+  "c": "Kagi",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-21"
+ },
  "pp1-teacher-lelani-school-400c0d": {
   "t": "PP1 Teacher",
   "c": "Lelani School",
@@ -2162,6 +2176,13 @@
   "k": "Other",
   "closed": "2026-12-06"
  },
+ "tupande-fleet-operations-coordinator-one-acre-fund-kenya-81945d": {
+  "t": "Tupande Fleet Operations Coordinator",
+  "c": "One Acre Fund Kenya",
+  "l": "Kakamega",
+  "k": "Logistics",
+  "closed": "2026-12-21"
+ },
  "tupande-health-safety-security-and-transport-hsst-coordinato-3ba00e": {
   "t": "Tupande Health, Safety, Security, and Transport (HSST) Coordinator",
   "c": "One Acre Fund Kenya",
@@ -2196,6 +2217,13 @@
   "l": "Kakamega",
   "k": "Logistics",
   "closed": "2026-12-06"
+ },
+ "tupande-zone-supervisor-kabenes-zone-one-acre-fund-kenya-9f32df": {
+  "t": "Tupande Zone Supervisor - Kabenes Zone",
+  "c": "One Acre Fund Kenya",
+  "l": "Other Kenya",
+  "k": "Other",
+  "closed": "2026-12-21"
  },
  "tupande-zone-supervisor-ntmaru-and-oldanyati-one-acre-fund-k-520ab5": {
   "t": "Tupande Zone Supervisor (Ntmaru and Oldanyati)",
