@@ -209,6 +209,13 @@
   "k": "Sales",
   "closed": "2026-11-23"
  },
+ "business-development-manager-indus-travels-0a0cb6": {
+  "t": "Business Development Manager",
+  "c": "Indus Travels",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-26"
+ },
  "business-development-specialist-prospex-crm-37c0c7": {
   "t": "Business Development Specialist",
   "c": "Prospex CRM",
@@ -369,6 +376,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-11-18"
+ },
+ "cloud-qa-engineer-clickhouse-35ee72": {
+  "t": "Cloud QA Engineer",
+  "c": "ClickHouse",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-26"
  },
  "collection-officer-tenakata-4ff726": {
   "t": "Collection Officer",
