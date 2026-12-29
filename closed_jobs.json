@@ -902,6 +902,13 @@
   "k": "Sales",
   "closed": "2026-12-25"
  },
+ "full-time-video-editor-remote-overseas-awe-inspired-fdb9a4": {
+  "t": "Full-Time Video Editor (Remote, Overseas)",
+  "c": "Awe Inspired",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-29"
+ },
  "fx-trader-nala-feadda": {
   "t": "FX Trader",
   "c": "NALA",
@@ -964,6 +971,13 @@
   "l": "Remote",
   "k": "Other",
   "closed": "2026-12-20"
+ },
+ "gtm-engineer-customer-success-nooks-a61d52": {
+  "t": "GTM Engineer, Customer Success",
+  "c": "Nooks",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-29"
  },
  "head-of-engineering-lemon-io-e25e74": {
   "t": "Head of Engineering",
@@ -1279,6 +1293,13 @@
   "l": "Nairobi",
   "k": "Finance",
   "closed": "2026-12-09"
+ },
+ "manager-office-of-the-ceo-one-acre-fund-89542c": {
+  "t": "Manager, Office of the CEO",
+  "c": "One Acre Fund",
+  "l": "Nairobi",
+  "k": "Other",
+  "closed": "2026-12-29"
  },
  "manager-product-design-carrot-306d40": {
   "t": "Manager, Product Design",
@@ -2008,6 +2029,13 @@
   "k": "Tech",
   "closed": "2026-12-18"
  },
+ "senior-react-full-stack-developer-lemon-io-dcb2b7": {
+  "t": "Senior React Full-stack Developer",
+  "c": "Lemon.io",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2026-12-29"
+ },
  "senior-security-operations-manager-carrot-fdda89": {
   "t": "Senior Security Operations Manager",
   "c": "Carrot",
@@ -2252,6 +2280,13 @@
   "l": "Sagana",
   "k": "Logistics",
   "closed": "2026-12-06"
+ },
+ "tupande-crop-sourcing-supervisor-one-acre-fund-kenya-c42475": {
+  "t": "Tupande Crop Sourcing Supervisor",
+  "c": "One Acre Fund Kenya",
+  "l": "Sagana",
+  "k": "Other",
+  "closed": "2026-12-29"
  },
  "tupande-electrical-maintenance-officer-fixed-term-one-acre-f-f72977": {
   "t": "Tupande Electrical Maintenance Officer (Fixed-Term)",
