@@ -461,6 +461,13 @@
   "k": "Other",
   "closed": "2026-11-23"
  },
+ "creative-director-lattice-46ed93": {
+  "t": "Creative Director",
+  "c": "Lattice",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-31"
+ },
  "creative-marketing-project-coordinator-capslock-033e74": {
   "t": "Creative Marketing Project Coordinator",
   "c": "CapsLock",
@@ -1020,6 +1027,13 @@
   "l": "Remote",
   "k": "Other",
   "closed": "2026-12-25"
+ },
+ "head-of-product-marketing-lattice-27a761": {
+  "t": "Head of Product Marketing",
+  "c": "Lattice",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2026-12-31"
  },
  "head-of-revenue-operations-elevenlabs-183a8d": {
   "t": "Head of Revenue Operations",
@@ -1818,6 +1832,13 @@
   "l": "Other Kenya",
   "k": "Finance",
   "closed": "2026-10-24"
+ },
+ "sales-development-representative-sdr-fintech-chief-9e3820": {
+  "t": "Sales Development Representative (SDR) – Fintech",
+  "c": "Chief",
+  "l": "Remote",
+  "k": "Sales",
+  "closed": "2026-12-31"
  },
  "sales-development-representative-uk-b2b-outbound-d2b-c985d2": {
   "t": "Sales Development Representative (UK B2B Outbound)",
