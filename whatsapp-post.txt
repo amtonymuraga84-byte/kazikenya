@@ -1,27 +1,7 @@
 🔔 *New jobs on RemoteKazi*
 
-💼 *Lead Salesforce Developer*
-Fundingo · Remote
-https://remotekazi.com/jobs/lead-salesforce-developer-fundingo-bcc5bb/
-
-💼 *Founding Software Engineer*
-Neuroscale AI · Remote
-https://remotekazi.com/jobs/founding-software-engineer-neuroscale-ai-3a2d7a/
-
-💼 *Customer Support Advisor (Basque/Euskara & English) - Remote, Phone & Email*
-ModSquad · Remote
-https://remotekazi.com/jobs/customer-support-advisor-basque-euskara-english-remote-phone-48a8ee/
-
-💼 *Senior Snowflake Developer (Data Architect)*
-Proxify AB · Remote
-https://remotekazi.com/jobs/senior-snowflake-developer-data-architect-proxify-ab-7dab04/
-
-💼 *Senior Data Engineer (PySpark & Cloud Data Platforms)*
-Proxify AB · Remote
-https://remotekazi.com/jobs/senior-data-engineer-pyspark-cloud-data-platforms-proxify-ab-52edd2/
-
-💼 *Senior dbt Developer (Analytics Engineer)*
-Proxify AB · Remote
-https://remotekazi.com/jobs/senior-dbt-developer-analytics-engineer-proxify-ab-34915d/
+💼 *Customer Care Representative*
+Resolv.Global · Remote
+https://remotekazi.com/jobs/customer-care-representative-resolv-global-8c6ecf/
 
 More jobs: https://remotekazi.com

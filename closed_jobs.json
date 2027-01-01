@@ -1147,6 +1147,13 @@
   "k": "Tech",
   "closed": "2026-11-18"
  },
+ "it-security-lead-opsmill-940fa6": {
+  "t": "IT & Security Lead",
+  "c": "OpsMill",
+  "l": "Remote",
+  "k": "Tech",
+  "closed": "2027-01-01"
+ },
  "it-software-specialist-yellow-pages-kenya-530264": {
   "t": "IT Software Specialist",
   "c": "Yellow Pages Kenya",
@@ -1903,6 +1910,13 @@
   "k": "Tech",
   "closed": "2026-12-25"
  },
+ "senior-behavioral-researcher-strategist-appleseed-779a85": {
+  "t": "Senior Behavioral Researcher & Strategist",
+  "c": "Appleseed",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2027-01-01"
+ },
  "senior-data-engineer-credit-reporting-sezzle-65fd85": {
   "t": "Senior Data Engineer, Credit Reporting",
   "c": "Sezzle",
@@ -2112,6 +2126,13 @@
   "l": "Remote",
   "k": "Tech",
   "closed": "2026-12-18"
+ },
+ "senior-technical-recruiter-mailerlite-1e9b78": {
+  "t": "Senior Technical Recruiter",
+  "c": "MailerLite",
+  "l": "Remote",
+  "k": "Other",
+  "closed": "2027-01-01"
  },
  "seo-content-specialist-donorbox-df4947": {
   "t": "SEO Content Specialist",
